@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Realtime 英語瞬間英作文 MVP</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Realtime 英語瞬間英作文 MVP</h1>
+      <section class="controls">
+        <button id="startBtn">Start Practice</button>
+        <label>
+          Voice
+          <select id="voiceSelect">
+            <option value="verse">verse</option>
+            <option value="alloy">alloy</option>
+            <option value="marin">marin</option>
+            <option value="cedar">cedar</option>
+          </select>
+        </label>
+        <label>
+          Level
+          <select id="difficulty">
+            <option value="A1">A1</option>
+            <option value="A2" selected>A2</option>
+            <option value="B1">B1</option>
+            <option value="B2">B2</option>
+            <option value="C1">C1</option>
+            <option value="C2">C2</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="panes">
+        <div class="pane">
+          <h2>Assistant</h2>
+          <div id="assistantText" class="text"></div>
+          <audio id="assistantAudio" autoplay></audio>
+        </div>
+        <div class="pane">
+          <h2>You</h2>
+          <div id="userText" class="text"></div>
+        </div>
+      </section>
+
+      <section class="logs">
+        <h2>Events</h2>
+        <pre id="log"></pre>
+      </section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+  </html>

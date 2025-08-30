@@ -1,0 +1,16 @@
+{
+  "name": "gpt-realtime-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Minimal web prototype for GPT Realtime-based shadowing/instant translation training",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "NODE_ENV=development node server/server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
+
